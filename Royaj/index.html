@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کارت ویزیت دیجیتال</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', sans-serif;
+      background: linear-gradient(135deg, #10091D, #28193D, #46315C, #68507B);
+      background-size: 300% 300%;
+      animation: bgMove 10s ease infinite;
+      color: #D9D8D9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      background: rgba(70, 49, 92, 0.9);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 600px;
+      width: 90%;
+      box-shadow: 0 0 30px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    .name {
+      font-size: 26px;
+      font-weight: bold;
+      color: #D9D8D9;
+    }
+
+    .role {
+      font-size: 18px;
+      color: #B3A3BA;
+      margin-bottom: 20px;
+    }
+
+    .line {
+      width: 60px;
+      height: 2px;
+      background-color: #8D769A;
+      margin: 10px auto 20px;
+      border-radius: 2px;
+    }
+
+    .info {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    .social-btn {
+      background: #8D769A;
+      border: none;
+      color: #10091D;
+      font-weight: bold;
+      border-radius: 10px;
+      padding: 10px 25px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .social-btn:hover {
+      background: #B3A3BA;
+      transform: scale(1.05);
+    }
+
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 25px;
+      }
+      .name { font-size: 22px; }
+      .role { font-size: 16px; }
+      .social-btn { padding: 8px 20px; }
+    }
+    .butterfly {
+  position: fixed;
+  top: 10%;
+  right: 5%;
+  width: 80px;
+  height: auto;
+  z-index: 1000;
+  animation: floatButterfly 3s ease-in-out infinite;
+}
+
+.butterfly {
+  position: fixed;
+  width: 60px;
+  height: auto;
+  z-index: 1000;
+  animation: flutter 20s ease-in-out infinite;
+}
+
+@keyframes flutter {
+  0% {
+    top: 20%;
+    left: 20%;
+    transform: rotate(0deg) scale(1);
+  }
+  20% {
+    top: 15%;
+    left: 40%;
+    transform: rotate(15deg) scale(0.95);
+  }
+  40% {
+    top: 25%;
+    left: 60%;
+    transform: rotate(-10deg) scale(1.05);
+  }
+  60% {
+    top: 35%;
+    left: 30%;
+    transform: rotate(5deg) scale(0.98);
+  }
+  80% {
+    top: 10%;
+    left: 70%;
+    transform: rotate(-5deg) scale(1);
+  }
+  100% {
+    top: 20%;
+    left: 20%;
+    transform: rotate(0deg) scale(1);
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="card">
+<div class="name">
+  <img src="logo.png" alt="رویاج" style="height: 250px; width: auto;">
+</div>    <div class="role">اجرای رویایی هر رویداد با تیم رویاج</div>
+    <div class="line"></div>
+    <div class="text" style=" text-align: justify; text-justify: inter-word">روياج : اجراى رويدادها به سبك خاص و حرفه‌اى براى كسب و كارها<br>
+تیم ما مركز خلق لحظه‌هاى ماندگار و سازمان‌يافته‌اى كه كسب‌وكارها رو جلوه‌گر مى‌كنه.
+    </div>
+    <div class="line"></div>
+ <div class="text" style=" text-align: justify; text-justify: inter-word">روياج، يك تیم خلاق در زمينه طراحى و اجراى مراسم‌ها و رويدادهاى کسب و کار شما<br>
+
+۱.افتتاحیه و اختتامیه<br>
+۲.همایش‌ها و سمینارها<br>
+۳.مراسمات رونمایی از محصول<br>
+۴.ایونت‌ها و نمایشگاه‌ها<br>
+۵.رویدادی‌های مناسبتی و ..<br>
+ما در رویاج رویدادها را از ایده تا اجرا به بهترین نحو مدیریت میکنیم
+با تيمى از متخصصان، طراحان، برنامه‌ريزان و مشاوران، روياج تبديل به اتاق فكر و بازوى اجرايى برندها براى درخشش در مناسبت‌هايشان می‌شود.
+    </div>
+        <div class="line"></div>
+
+    <div class="info">📞 تلفن: 6405 025 0996  </div>
+
+    <div class="info">📧 ایمیل: Royaj.team@Gmail.com</div>
+
+    <button class="social-btn">صفحه اینستاگرام من</button>
+  </div>
+<!-- گیف پرانه -->
+<img src="butterfly.gif" alt="پروانه متحرک" class="butterfly">
+</body>
+</html>
